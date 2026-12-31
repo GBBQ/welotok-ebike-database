@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file: 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Подбор электровелосипеда · Велоток</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#191c20;--hot:#fa590f;--muted:#58616b;--line:#dfe3e6;--pale:#f4f6f7;--rust:#a73300;accent-color:var(--rust)}
+body{margin:0;color:var(--ink);font:16px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{max-width:1220px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+a{color:inherit;text-underline-offset:4px;text-decoration-color:#9cabb4}
+a:hover{color:var(--rust);text-decoration-color:currentColor}
+header,.brand,.top,.toolbar,.actions,.picks,.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:78px;border-bottom:1px solid var(--line)}
+.brand{font-size:23px;font-weight:750;letter-spacing:-.7px;gap:8px;text-decoration:none}
+header small{color:var(--muted);font-size:14px}
+.top{margin:32px 0;gap:32px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(29px,min(8.9vw,max(34px,4vw)),56px);line-height:1.04;letter-spacing:-.042em;font-weight:720;overflow-wrap:anywhere}
+p{color:var(--muted)}
+.top p{max-width:620px;margin-top:16px;font-size:17px}
+.bike{width:30%;max-width:308px;flex-shrink:0}
+button,input,select{font:inherit;border:1px solid #b7c1c8;border-radius:9px;padding:8px 11px;background:white;color:var(--ink);min-height:44px}
+button,select,input[type=checkbox],.check{cursor:pointer}
+button{font-weight:600;white-space:nowrap}
+button:not(:disabled):hover{background:#ffeadf;border-color:#cf500f;color:#832a02}
+button:disabled{opacity:.55;cursor:default}
+.primary{color:white;background:var(--ink);border-color:var(--ink)}
+:focus-visible{outline:3px solid #2c70c4;outline-offset:3px}
+label{font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:6px;min-width:0}
+input,select{font-size:16px;font-weight:400;min-width:0}
+input:invalid{border-color:#b32910}
+.filters{display:grid;grid-template-columns:1.65fr 1fr 1fr 1fr;gap:16px;padding:22px;border-radius:16px;background:var(--pale)}
+.check{display:flex;align-items:center;flex-direction:row;gap:8px;min-height:40px}
+input[type=checkbox]{width:20px;height:20px;min-height:0;margin:0;flex-shrink:0}
+.actions{grid-column:1/-1;flex-wrap:wrap;justify-content:flex-start;gap:8px 24px}
+.link{border:none;background:none;color:var(--rust);padding:6px 4px;font-size:15px}
+.actions .link{margin-left:auto}
+details{grid-column:1/-1;border-top:1px solid #d5dadf;padding-top:12px}
+summary{cursor:pointer;font-weight:600;font-size:15px}
+details div{display:flex;align-items:center;gap:16px;margin-top:16px}
+details label{flex:1}
+details p{flex:3;font-size:14px}
+.toolbar{margin:22px 0 10px;flex-wrap:wrap}
+.toolbar label{display:flex;flex-direction:row;align-items:center;gap:12px}
+#count{font-size:20px;letter-spacing:-.025em;font-weight:700}
+.picks{position:sticky;top:0;background:#fff;z-index:2;min-height:60px;border-bottom:1px solid var(--line);padding-block:8px;flex-wrap:wrap}
+#selected{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+#selected button{font-size:14px;min-height:38px;border:none;background:#fff0e8;color:#8f2d00;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#selected button:hover{background:#ffd9c6}
+[hidden]{display:none!important}
+table{width:100%;border-collapse:collapse;text-align:left;table-layout:fixed;font-size:15px}
+th,td{padding:16px 10px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+thead th{font-weight:500;color:var(--muted);font-size:14px}
+tbody th{font-weight:650}
+tbody tr:hover{background:#f8f9fa}
+tbody tr.chosen{background:#fff7f2}
+td small,th small{display:block;color:var(--muted);font-weight:400;font-size:13px;margin-top:3px}
+td strong{font-weight:650}
+td:last-child,.results thead th:last-child{text-align:right}
+.results th:first-child{width:25%}
+.results th:nth-child(2){width:17%}
+.results th:nth-child(4),.results th:nth-child(5){width:12%}
+.results th:last-child{width:13%}
+.results button{font-size:14px}
+[aria-pressed=true]{color:var(--rust);background:#fff2eb;border-color:#f28c57}
+.bar{margin-top:7px;display:block;width:94%;height:4px;border-radius:3px;background:#dfe4e7}
+.bar span{display:block;background:var(--hot);height:100%;border-radius:3px}
+#empty{text-align:center;padding:56px 10px}
+footer{padding-block:28px 48px;font-size:14px}
+footer p{max-width:760px;margin-bottom:16px}
+footer nav{display:flex;flex-wrap:wrap;gap:16px}
+dialog{border:none;width:min(960px,96vw);max-height:92dvh;max-width:100%;padding:0 24px 24px;border-radius:16px;color:inherit}
+dialog::backdrop{background:rgba(8,19,25,.56)}
+.dialog-head{position:sticky;top:0;background:#fff;padding-block:16px;z-index:1}
+.dialog-head h2{font-size:24px;letter-spacing:-.03em}
+.scroll{overflow:auto}
+dialog th,dialog td{vertical-align:top}
+dialog td:last-child{text-align:left}
+dialog th:first-child{width:20%}
+dialog p{font-size:14px;margin-top:12px}
+dialog .check{margin-bottom:10px}
+@media (max-width:1040px){
+  .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .results,.results tbody{display:block}
+  .results thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .results tbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-top:10px}
+  .results tr{display:grid;grid-template-columns:1fr 1fr;align-content:start;border:1px solid var(--line);border-radius:14px;padding:16px;gap:12px}
+  .results td,.results th{padding:0;border:none;text-align:left;width:auto!important}
+  .results th,.results td:last-child{grid-column:1/-1}
+  .results th{font-size:18px;border-bottom:1px solid var(--line);padding-bottom:12px}
+  .results td[data-label]::before{content:attr(data-label);font-size:13px;color:var(--muted);display:block;margin-bottom:2px}
+  .results button{width:100%}
+  .bar{max-width:140px}
+  details div{flex-wrap:wrap}
+  details p{flex-basis:100%}
+}
+@media (max-width:660px){
+  header{height:62px}
+  .top{margin:24px 0}
+  .top p{font-size:15px}
+  .bike,.toolbar label span{display:none}
+  .brand{font-size:19px}
+  header small{font-size:12px}
+  .filters{padding:14px;gap:12px}
+  .filters label{font-size:13px}
+  .actions{gap:0 14px}
+  .actions .link{margin-left:0}
+  .results tbody{grid-template-columns:1fr}
+  .toolbar{gap:8px}
+  #count{font-size:17px}
+  .toolbar select{font-size:14px;padding-inline:6px}
+  .picks{gap:6px;padding-block:6px}
+  #selected{flex-basis:100%;flex-wrap:nowrap;overflow-x:auto}
+  #selected button{flex-shrink:0;white-space:nowrap;max-width:none}
+  .picks .primary{width:100%}
+  dialog{padding:0 12px 12px}
+  .dialog-head h2{font-size:20px}
+  dialog table,dialog table tbody,dialog table thead{display:block}
+  dialog tr{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+  dialog td,dialog th{font-size:13px;padding:9px 5px}
+  dialog th:first-child{width:auto;grid-column:1/-1;background:var(--pale);font-weight:600}
+  dialog thead th:first-child{display:none}
+}
+@media print{.filters,.toolbar,.picks,.bike,.results td:last-child,.results th:last-child,dialog button,.check{display:none}tr{break-inside:avoid}body:has(dialog[open])>*:not(dialog){display:none}dialog[open]{position:static;width:auto;max-height:none;overflow:visible}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" data-site="/" href="https://welotok.ru/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=ebike_database&amp;utm_content=explorer" target="_blank" rel="noopener noreferrer"><svg width="32" height="28" viewBox="0 0 42 36" aria-hidden="true"><path fill="#fa590f" d="M0 3h10l8 17L29 3h12L20 34h-6zM13 3h12l-7 11z"/></svg>Велоток</a>
+  <small id="date">Офлайн-каталог</small>
+</header>
+<main>
+<section class="top">
+  <div><h1>Подбор электровелосипеда</h1>
+    <p>Выберите до трёх комплектаций. Сравните их по цене, массе и запасу хода при одинаковом расходе энергии.</p>
+  </div>
+  <svg class="bike" viewBox="0 0 340 172" aria-hidden="true" fill="none" stroke="#191c20" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="185" cy="82" r="79" fill="#fff1e8" stroke="none"/>
+    <path d="M5 161h329" stroke="#cdd1d6" stroke-width="2"/>
+    <g id="wheel" transform="translate(67 111)">
+      <path d="M0 -43v86M-43 0h86M-30-30l60 60M-30 30l60-60" stroke="#c4cbd0" stroke-width="2"/>
+      <circle r="45" stroke-width="11"/><circle r="34" stroke="#9da6ac" stroke-width="2"/>
+      <circle r="9" fill="#191c20"/>
+    </g>
+    <use href="#wheel" x="202"/>
+    <path d="M67 111l59-56 17 58-76-2zM141 113l97-75M269 111L225 15h-21M125 54l-7-27" stroke-width="7"/>
+    <path d="M102 25l39 1M201 15h15" stroke-width="10"/>
+    <path d="M148 106l86-66" stroke="#f55c14" stroke-width="14"/>
+    <path d="M152 95l-7-9 58-45 7 9z" fill="#191c20" stroke-width="4"/>
+    <circle cx="142" cy="112" r="15" fill="#fff" stroke-width="5"/>
+    <path d="M142 112l12 16h10M31 49h91M48 50l20 61M238 53l33 58" stroke-width="4"/>
+  </svg>
+</section>
+<p id="error" role="alert">Распакуйте архив целиком. Файлы explorer.html и snapshot.js должны лежать рядом. Для работы каталога нужен JavaScript.</p>
+<div id="app" hidden>
+  <form class="filters" id="filters">
+    <label>Модель или артикул<input id="query" type="search" placeholder="Например, U2 Pro" autocomplete="off"></label>
+    <label>Цена до, ₽<input id="budget" type="number" min="0" step="any" placeholder="Любая"></label>
+    <label>Масса до, кг<input id="mass" type="number" min="0" step="any" placeholder="Любая"></label>
+    <label>Нагрузка от, кг<input id="load" type="number" min="0" step="any" placeholder="Любая"></label>
+    <div class="actions">
+      <label class="check"><input type="checkbox" id="removable">Съёмная батарея</label>
+      <label class="check"><input type="checkbox" id="stock">Только с пометкой «В наличии»</label>
+      <button type="reset" class="link">Сбросить фильтры</button>
+    </div>
+    <details>
+      <summary id="scenario"></summary>
+      <div>
+        <label>Расход, Вт·ч/км<input id="use" type="number" min="1" max="200" value="25" step="any" required></label>
+        <label>Резерв, %<input id="reserve" type="number" min="0" max="95" value="20" step="any" required></label>
+        <p>Энергию батареи умножаем на долю без резерва и делим на расход. Реальный пробег зависит от температуры, нагрузки, рельефа и состояния батареи.</p>
+      </div>
+    </details>
+  </form>
+  <div class="toolbar">
+    <output id="count" aria-live="polite"></output>
+    <label><span>Порядок</span><select id="sort" aria-label="Сортировка">
+      <option value="source">Как в каталоге</option>
+      <option value="price">Сначала дешевле</option>
+      <option value="mass">Сначала легче</option>
+      <option value="energy">Больше энергии</option>
+      <option value="load">Выше нагрузка</option>
+      <option value="name">По названию</option>
+    </select></label>
+  </div>
+  <div class="picks" id="picks" hidden>
+    <div id="selected"></div>
+    <button class="primary" id="compare"></button>
+  </div>
+  <table class="results" aria-label="Электровелосипеды">
+    <thead><tr><th>Комплектация</th><th>Цена</th><th>Энергия</th><th>Масса</th><th>Пробег¹</th><th>Сравнение</th></tr></thead>
+    <tbody id="results"></tbody>
+  </table>
+  <p id="empty" role="status" hidden></p>
+</div>
+</main>
+<footer>
+  <p>¹ Пробег по выбранному сценарию. В сравнении отдельно приведены данные поставщиков. Цены и наличие зафиксированы на дату проверки. Условия могут измениться. Фильтр исключает строки без значения по выбранному параметру.</p>
+  <nav aria-label="На сайте Велотока" id="links"></nav>
+</footer>
+<dialog id="dialog" aria-labelledby="heading">
+  <div class="dialog-head"><h2 id="heading">Сравнение</h2><button id="close" autofocus>Закрыть</button></div>
+  <label class="check"><input id="diff" type="checkbox">Только различия</label>
+  <div class="scroll"><table id="comparison" aria-label="Сравнение комплектаций"></table></div>
+  <p id="assumptions"></p>
+  <p>Заявления о пробеге сделаны в разных условиях. Перед покупкой проверьте точную модификацию, наличие и цену по ссылке в названии.</p>
+</dialog>
+<script src="snapshot.js"></script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+function el(tag, text, cls) {
+  const part = document.createElement(tag);
+  if (text != null) part.textContent = text;
+  if (cls) part.className = cls;
+  return part;
+}
+const fmt = new Intl.NumberFormat('ru-RU', {maximumFractionDigits: 2});
+const withUnit = (v, unit) => Number.isFinite(v) ? fmt.format(v) + ' ' + unit : '—';
+const date = value => String(value || '').replace(/^(\d{4})-(\d\d)-(\d\d)$/, '$3.$2.$1');
+const norm = s => String(s).toLowerCase().replace(/ё/g,'е').replace(/[^a-zа-я0-9]/g,'');
+function site(label, path) {
+  try {
+    if (!path) throw Error();
+    const u = new URL(path, 'https://welotok.ru/');
+    if (u.origin !== 'https://welotok.ru' || u.username || u.password || u.protocol !== 'https:') throw Error();
+    u.searchParams.set('utm_source','github');
+    u.searchParams.set('utm_medium','referral');
+    u.searchParams.set('utm_campaign','ebike_database');
+    u.searchParams.set('utm_content','explorer');
+    return Object.assign(el('a', label), {href:u.href, target:'_blank', rel:'noopener noreferrer'});
+  } catch {
+    return el('span', label);
+  }
+}
+function number(s) {
+  const m = String(s).replace(/\s/g, '').match(/^(\d+(?:[.,]\d+)?)/);
+  return m ? Number(m[1].replace(',','.')) : null;
+}
+const data = window.WELOTOK;
+const rows = Array.isArray(data?.models) ? data.models.map((m,i) => {
+  const s = m.specifications || {};
+  return {i,m,s,name:m.name, price:m.priceRUB, load:m.maxLoadKg, mass:number(s['Масса']),
+    energy:number(s['Энергия¹'] ?? s['Энергия']), code:norm(m.name)};
+}) : [];
+const maxEnergy = Math.max(1, ...rows.map(r => r.energy));
+const selected = new Set();
+const val = id => $(id).valueAsNumber;
+const range = row => row.energy ? withUnit(Math.round(row.energy*(1-val('reserve')/100)/val('use')*10)/10, 'км') : '—';
+const price = row => withUnit(row.price,'₽');
+function matches(row) {
+  return row.code.includes(norm($('query').value)) &&
+    (!$('budget').value || row.price != null && row.price <= val('budget')) &&
+    (!$('mass').value || row.mass != null && row.mass <= val('mass')) &&
+    (!$('load').value || row.load != null && row.load >= val('load')) &&
+    (!$('removable').checked || row.m.removableBattery === true) &&
+    (!$('stock').checked || row.m.note === 'В наличии');
+}
+function sortBy(a,b) {
+  const k = $('sort').value;
+  if (k === 'source') return a.i - b.i;
+  if (k === 'name') return a.name.localeCompare(b.name, 'ru', {numeric:true});
+  if (a[k] == null || b[k] == null) return Number(a[k] == null) - Number(b[k] == null);
+  return (a[k]-b[k]) * (k === 'price' || k === 'mass' ? 1 : -1);
+}
+function rowView(row) {
+  const {m,s,i} = row;
+  const tr = el('tr'), title = el('th');
+  title.scope = 'row';
+  title.append(site(row.name,m.url));
+  title.append(el('small',[s['Напряжение'], s['Ёмкость'], withUnit(row.load, 'кг нагрузки')].filter(x=>x && x!=='—').join(' · ')));
+  tr.append(title);
+  function cell(label, text) {
+    const td = el('td',text);
+    td.dataset.label = label;
+    tr.append(td);
+    return td;
+  }
+  const p = cell('Цена');
+  p.append(el('strong',price(row)),el('small',[date(m.priceDate),m.note].filter(Boolean).join(' · ')));
+  const wh = cell('Энергия',withUnit(row.energy,'Вт·ч'));
+  if (row.energy) {
+    const bar = el('span',null,'bar'), fill = el('span');
+    fill.style.width = row.energy/maxEnergy*100+'%';
+    bar.append(fill);
+    wh.append(bar);
+  }
+  cell('Масса',s['Масса'] || '—');
+  cell('Пробег¹',range(row));
+  const btn = el('button');
+  btn.dataset.index = i;
+  btn.addEventListener('click',()=>toggle(i));
+  const td = el('td');
+  td.append(btn);
+  tr.append(td);
+  return tr;
+}
+function toggle(i) {
+  if (selected.has(i)) selected.delete(i);
+  else if (selected.size < 3) selected.add(i);
+  selection();
+}
+function selection() {
+  $('selected').replaceChildren();
+  $('picks').hidden = !selected.size;
+  $('compare').textContent = selected.size < 2 ? 'Выберите ещё одну' : 'Сравнить ('+selected.size+' из 3)';
+  $('compare').disabled = selected.size < 2 || !$('filters').checkValidity();
+  for (const i of selected) {
+    const btn = el('button',rows[i].name + ' ×');
+    btn.setAttribute('aria-label','Убрать из сравнения ' + rows[i].name);
+    btn.onclick = () => toggle(i);
+    $('selected').append(btn);
+  }
+  for (const btn of $('results').querySelectorAll('button')) {
+    const i = Number(btn.dataset.index), chosen = selected.has(i);
+    btn.textContent = chosen ? '✓ Выбрано' : '+ Добавить';
+    btn.setAttribute('aria-label','Сравнение · ' + rows[i].name);
+    btn.setAttribute('aria-pressed',String(chosen));
+    btn.disabled = !chosen && selected.size === 3;
+    btn.closest('tr').classList.toggle('chosen',chosen);
+  }
+}
+function render() {
+  const valid = $('filters').checkValidity();
+  const found = valid ? rows.filter(matches).sort(sortBy) : [];
+  $('scenario').textContent = $('use').validity.valid && $('reserve').validity.valid ?
+    'Расчёт пробега · '+ withUnit(val('use'),'Вт·ч/км')+' · резерв '+withUnit(val('reserve'),'%') :
+    'Уточните расход и резерв';
+  $('count').textContent = 'Найдено '+found.length+' из '+rows.length;
+  $('results').replaceChildren(...found.map(rowView));
+  $('empty').hidden = found.length > 0;
+  $('empty').textContent = valid ? 'Совпадений нет. Измените условия или сбросьте фильтры.' :
+    'Проверьте значения. Расход от 1 до 200 Вт·ч/км, резерв от 0 до 95%. Цена, масса и нагрузка от нуля.';
+  selection();
+}
+function comparison() {
+  const items = [...selected].map(i=>rows[i]), table = $('comparison');
+  const head = el('thead'), line = el('tr'), body = el('tbody');
+  table.style.setProperty('--n',items.length);
+  line.append(el('th','Параметр'));
+  for (const r of items) {
+    const h = el('th');
+    h.scope = 'col';
+    h.append(site(r.name,r.m.url));
+    line.append(h);
+  }
+  head.append(line);
+  function field(label,fn) {
+    const values = items.map(r=>fn(r) || '—');
+    if ($('diff').checked && new Set(values).size === 1) return;
+    const tr = el('tr'), h = el('th',label);
+    h.scope = 'row';
+    tr.append(h,...values.map(v=>el('td',v)));
+    body.append(tr);
+  }
+  field('Цена',price);
+  field('Дата цены',r=>date(r.m.priceDate));
+  field('Условия',r=>r.m.note);
+  field('Расчётный пробег',range);
+  field('Макс. нагрузка',r=>withUnit(r.load,'кг'));
+  field('Съёмная батарея',r=>r.m.removableBattery == null ? 'Нет данных' : r.m.removableBattery ? 'Да' : 'Нет');
+  for (const key of new Set(items.flatMap(r=>Object.keys(r.s)))) field(key.replace('¹',''),r=>r.s[key]);
+  table.replaceChildren(head,body);
+  $('assumptions').textContent = (body.children.length ? '' : 'Все указанные параметры совпадают. ') + $('scenario').textContent + '. Прочерк означает отсутствие данных.';
+}
+$('filters').oninput = render;
+$('filters').onsubmit = e=>e.preventDefault();
+$('filters').onreset = ()=>setTimeout(render,0);
+$('sort').onchange = render;
+$('compare').onclick = ()=>{comparison(); $('dialog').showModal();};
+$('close').onclick = ()=>$('dialog').close();
+$('diff').onchange = comparison;
+$('links').append(site('Каталог Велотока','/modeli/'),site('Калькулятор пробега','/kalkulyator/'),site('Стоимость владения','/raschety/stoimost-vladeniya/'));
+if (rows.length) {
+  $('date').textContent = 'Данные на ' + date(data.asOf);
+  render();
+  $('error').hidden = true;
+  $('app').hidden = false;
+}
+</script>
+</body>
+</html>

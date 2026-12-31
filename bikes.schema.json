@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Велоток • https://welotok.ru/catalog.json • normalised variants",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "description": "Уникальный идентификатор версии в пределах каталога Велотока"
+      },
+      "name": {
+        "type": "string",
+        "description": "Полное обозначение из карточки, включая артикул при наличии"
+      },
+      "brand": {
+        "type": "string",
+        "description": "Группа по началу названия, включая обозначение SK8"
+      },
+      "voltage_v": {
+        "type": "number",
+        "description": "Номинальное напряжение, В",
+        "exclusiveMinimum": 0
+      },
+      "capacity_ah": {
+        "type": "number",
+        "description": "Заявленная ёмкость, А·ч",
+        "exclusiveMinimum": 0
+      },
+      "energy_wh": {
+        "type": "number",
+        "description": "Расчётная энергия по номиналам, Вт·ч",
+        "exclusiveMinimum": 0
+      },
+      "mass_kg": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Масса без дополнительных оговорок в источнике, кг",
+        "exclusiveMinimum": 0
+      },
+      "mass_text": {
+        "type": "string",
+        "description": "Исходная формулировка о массе"
+      },
+      "max_load_kg": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "Ограничение нагрузки по источнику, кг",
+        "exclusiveMinimum": 0
+      },
+      "removable": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "Указана ли съёмная батарея"
+      },
+      "wheels": {
+        "type": "string",
+        "description": "Размер и описание колёс"
+      },
+      "brakes": {
+        "type": "string",
+        "description": "Описание тормозов"
+      },
+      "charger": {
+        "type": "string",
+        "description": "Данные штатного зарядного устройства"
+      },
+      "range_claim": {
+        "type": "string",
+        "description": "Заявление о дальности из каталога, не результат теста"
+      },
+      "price_rub": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "Цена предложения в рублях на указанную дату",
+        "exclusiveMinimum": 0
+      },
+      "price_date": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Дата наблюдения цены",
+        "format": "date"
+      },
+      "note": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Наличие и условия цены по источнику"
+      },
+      "price_source": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Источник цены",
+        "format": "uri",
+        "pattern": "^https://"
+      },
+      "spec_source": {
+        "type": "string",
+        "description": "Источник характеристик",
+        "format": "uri",
+        "pattern": "^https://"
+      },
+      "url": {
+        "type": "string",
+        "description": "Страница Велотока с якорем комплектации",
+        "format": "uri",
+        "pattern": "^https://"
+      },
+      "catalog_date": {
+        "type": "string",
+        "description": "Дата среза каталога",
+        "format": "date"
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "brand",
+      "voltage_v",
+      "capacity_ah",
+      "energy_wh",
+      "mass_kg",
+      "mass_text",
+      "max_load_kg",
+      "removable",
+      "wheels",
+      "brakes",
+      "charger",
+      "range_claim",
+      "price_rub",
+      "price_date",
+      "note",
+      "price_source",
+      "spec_source",
+      "url",
+      "catalog_date"
+    ],
+    "additionalProperties": false,
+    "if": {
+      "properties": {
+        "price_rub": {
+          "type": "null"
+        }
+      }
+    },
+    "then": {
+      "properties": {
+        "price_source": {
+          "type": "null"
+        },
+        "price_date": {
+          "type": "null"
+        }
+      }
+    },
+    "else": {
+      "properties": {
+        "price_source": {
+          "type": "string"
+        },
+        "price_date": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

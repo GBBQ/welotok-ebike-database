@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="284" viewBox="0 0 1120 284" role="img" aria-labelledby="name details">
+<title id="name">Велоток • welotok.ru</title><desc id="details">База электровелосипедов. Схема велосипеда с мотором в задней втулке и батареей в раме.</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#283334" fill="none"/></pattern>
+<g id="rim"><circle r="69" fill="#162224" stroke="#f4f5ef" stroke-width="12"/><circle r="57" fill="none" stroke="#7d918e" stroke-width="2"/>
+<path d="M-57 0H57M0-57V57M-40-40L40 40M-40 40L40-40M-52 -22L52 22M-22-52L22 52M22-52L-22 52M-52 22L52-22" stroke="#657775" stroke-width="1.5"/><circle r="9" fill="#f3f5ef"/></g></defs>
+<rect width="1120" height="284" rx="14" fill="#142022"/><rect x="520" width="600" height="284" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path fill="#ff682f" transform="translate(46 51) scale(1.86)" d="M0 3h10l8 17L29 3h12L20 34h-6zM13 3h12l-7 11z"/>
+<text x="135" y="115" font-weight="700" font-size="78" fill="#f8faf6" letter-spacing="-3">Велоток</text>
+<text x="47" y="168" fill="#d0dfdb" font-size="29">База электровелосипедов России</text>
+<text x="49" y="236" fill="#ff854e" font-weight="700" font-size="20" letter-spacing="2">WELOTOK.RU</text>
+<text x="247" y="236" fill="#a2b5b0" font-size="18" letter-spacing="1">CSV  /  JSON  /  SQLITE</text>
+</g>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M579 252H1077" stroke="#6b827e" stroke-width="2"/>
+<use href="#rim" x="669" y="177"/><use href="#rim" x="980" y="177"/>
+<path d="M669 177L753 94L784 181Z M784 181L910 72L753 94L744 64M980 177L899 41L917 29H881" stroke="#f3f5ef" stroke-width="10"/>
+<path d="M720 60h54M875 29h28" stroke="#f3f5ef" stroke-width="13"/>
+<path d="M611 90H750M623 91L669 177M927 87L979 177" stroke="#cdd7cf" stroke-width="5"/>
+<path d="M802 165L905 76" stroke="#ff682f" stroke-width="17"/>
+<path d="M796 144l-10-12 57-47 10 12z" fill="#ff682f" stroke="#ff682f" stroke-width="5"/>
+<circle cx="669" cy="177" r="20" stroke="#ff682f" stroke-width="4" fill="#142022"/>
+<circle cx="784" cy="181" r="18" stroke="#f3f5ef" stroke-width="4" fill="#142022"/>
+<path d="M784 181l18 25h19M784 181L763 158h-13" stroke="#f3f5ef" stroke-width="5"/>
+<path d="M581 175H529M573 191H551" stroke="#ff682f" stroke-width="4"/>
+</g></svg>

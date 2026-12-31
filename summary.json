@@ -1,0 +1,23 @@
+{
+  "catalog_date": "2026-12-30",
+  "latest_page_change": "2026-12-30",
+  "variants": 41,
+  "review_pages": 32,
+  "branded_groups": {
+    "ACID": 2,
+    "Eltreco": 2,
+    "GREEN CITY": 1,
+    "Kugoo": 7,
+    "Minako": 20,
+    "SK8": 1,
+    "Wenbox": 8
+  },
+  "pages": 120,
+  "price_observations": 40,
+  "missing": {
+    "price_rub": 1,
+    "mass_kg": 6,
+    "max_load_kg": 3,
+    "removable": 20
+  }
+}

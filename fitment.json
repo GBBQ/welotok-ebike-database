@@ -1,0 +1,2402 @@
+[
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-C501",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M3050",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M315",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M355",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M365",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M375",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M395",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M4050",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M415",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M416",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M416A",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M445",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M446",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M447",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M465",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M475",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M485",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M486",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M495",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M525",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M575",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT200",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT400",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT410",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT500",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-T615",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-T675",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-TX805",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U6030-F",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U6030-R",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-UR300",
+    "pad": "BP-B05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-B05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6120",
+    "pad": "BP-D02S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D02S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6220",
+    "pad": "BP-D02S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D02S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M640",
+    "pad": "BP-D02S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D02S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7120",
+    "pad": "BP-D02S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D02S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8020",
+    "pad": "BP-D02S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D02S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M810",
+    "pad": "BP-D02S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D02S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8120",
+    "pad": "BP-D02S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D02S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M820",
+    "pad": "BP-D02S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D02S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT420",
+    "pad": "BP-D02S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D02S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT520",
+    "pad": "BP-D02S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D02S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT620",
+    "pad": "BP-D02S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D02S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U8020",
+    "pad": "BP-D02S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D02S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6120",
+    "pad": "BP-D03S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D03S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6220",
+    "pad": "BP-D03S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D03S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M640",
+    "pad": "BP-D03S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D03S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7120",
+    "pad": "BP-D03S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D03S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8020",
+    "pad": "BP-D03S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D03S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M810",
+    "pad": "BP-D03S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D03S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8120",
+    "pad": "BP-D03S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D03S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M820",
+    "pad": "BP-D03S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D03S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT420",
+    "pad": "BP-D03S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D03S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT520",
+    "pad": "BP-D03S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D03S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT620",
+    "pad": "BP-D03S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D03S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U8020",
+    "pad": "BP-D03S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-D03S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-CX77",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6000",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6100",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M615",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6200",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M666",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M675",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7000",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7100",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M785",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8000",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8100",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9000",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9020",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M985",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M987",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT600",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R317",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R517",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R785",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS785",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-S700",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-S7000",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U8000",
+    "pad": "BP-G04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-CX77",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6000",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6100",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M615",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6200",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M666",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M675",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7000",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7100",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M785",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8000",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8100",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9000",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9020",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M985",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M987",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT600",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R317",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R517",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R785",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS785",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-S700",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-S7000",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U8000",
+    "pad": "BP-G05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-G05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M640",
+    "pad": "BP-H03A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-H03A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8020",
+    "pad": "BP-H03A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-H03A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M820",
+    "pad": "BP-H03A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-H03A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M640",
+    "pad": "BP-H03C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-H03C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8020",
+    "pad": "BP-H03C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-H03C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M820",
+    "pad": "BP-H03C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-H03C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6000",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6100",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M615",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6200",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M666",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M675",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7000",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7100",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M785",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8000",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8100",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9000",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9020",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M985",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M987",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT600",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R785",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS785",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-S700",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U8000",
+    "pad": "BP-J04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6000",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6100",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M615",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M6200",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M666",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M675",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7000",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7100",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M785",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8000",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8100",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9000",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9020",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M985",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M987",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT600",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R785",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS785",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-S700",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U8000",
+    "pad": "BP-J05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-J05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-4770",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8110",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9100",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9110",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9200",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT805",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R7070",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R7170",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R8070",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R8170",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R9170",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R9270",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS305",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS405",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS505",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS805",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX400",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX410",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX810",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX820",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U5000",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U8010",
+    "pad": "BP-K04S-MX",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K04S-MX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-4770",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8110",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9100",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9110",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9200",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT805",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R7070",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R7170",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R8070",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R8170",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R9170",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R9270",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS305",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS405",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS505",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS805",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX400",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX410",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX810",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX820",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U5000",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U8010",
+    "pad": "BP-K05S-RX",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-K05S-RX.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-4770",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7110",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8110",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT805",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R7070",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R7170",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R8070",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R8170",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R9170",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R9270",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS305",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS405",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS505",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS805",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX400",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX410",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX810",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX820",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U5000",
+    "pad": "BP-L04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-4770",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7110",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8110",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-MT805",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R7070",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R7170",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R8070",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R8170",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R9170",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-R9270",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS305",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS405",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS505",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RS805",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX400",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX410",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX810",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-RX820",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U5000",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U8010",
+    "pad": "BP-L05A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-L05A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7120",
+    "pad": "BP-N03A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-N03A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8120",
+    "pad": "BP-N03A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-N03A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9120",
+    "pad": "BP-N03A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-N03A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U8020",
+    "pad": "BP-N03A-RF",
+    "material": "resin",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-N03A-RF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M7120",
+    "pad": "BP-N04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-N04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M8120",
+    "pad": "BP-N04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-N04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-M9120",
+    "pad": "BP-N04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-N04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "manufacturer": "Shimano",
+    "caliper": "BR-U8020",
+    "pad": "BP-N04C-MF",
+    "material": "metal",
+    "scope": "caliper_only",
+    "source_url": "https://bike.shimano.com/products/service-and-upgrade-parts/pdp.P-BP-N04C-MF.html",
+    "welotok_url": "https://welotok.ru/zapchasti/tormoznye-kolodki/",
+    "checked_on": "2026-12-31"
+  }
+]

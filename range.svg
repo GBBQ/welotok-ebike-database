@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="510" viewBox="0 0 920 510" role="img" aria-labelledby="title desc">
+  <title id="title">Велоток. Как расход влияет на пробег</title>
+  <desc id="desc">Батарея 60 В и 30 А·ч даёт номинально 1800 Вт·ч. Оставим 360 в резерве. При расходе 20, 25 и 30 Вт·ч на километр расчётный пробег составит 72, 57,6 и 48 километров.</desc>
+  <defs>
+    <clipPath id="battery"><rect x="44" y="106" width="820" height="58" rx="8"/></clipPath>
+    <pattern id="stripes" patternUnits="userSpaceOnUse" width="10" height="10">
+      <path d="M-1 1L1 -1M0 10L10 0M9 11L11 9" stroke="#cd4300" stroke-opacity=".15" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="510" rx="18" fill="#f5f6f7"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#191c20">
+    <path transform="translate(44 30) scale(.8)" fill="#fa590f" d="M0 3h10l8 17L29 3h12L20 34h-6zM13 3h12l-7 11z"/>
+    <text x="88" y="54" font-size="26" font-weight="700">Велоток</text>
+    <text x="876" y="54" text-anchor="end" font-size="25" font-weight="700">60 В × 30 А·ч = 1 800 Вт·ч</text>
+    <rect x="864" y="121" width="12" height="28" rx="3" fill="#89929a"/>
+    <g clip-path="url(#battery)">
+      <rect x="44" y="106" width="656" height="58" fill="#191c20"/>
+      <rect x="700" y="106" width="164" height="58" fill="#ffe2cf"/>
+      <rect x="700" y="106" width="164" height="58" fill="url(#stripes)"/>
+    </g>
+    <g font-size="21" font-weight="700">
+      <text x="62" y="142" fill="white">На маршрут · 1 440 Вт·ч</text>
+      <text x="782" y="142" text-anchor="middle" fill="#823000">Резерв 20%</text>
+    </g>
+    <path d="M700 172v9h164v-9" fill="none" stroke="#b53f00" stroke-width="2"/>
+    <text x="782" y="207" text-anchor="middle" fill="#923400" font-size="19">360 Вт·ч</text>
+    <text x="44" y="250" font-size="24" font-weight="700">Расход</text>
+    <text x="236" y="250" font-size="24" font-weight="700">Пробег до резерва</text>
+    <g fill="#e1e5e8">
+      <rect x="236" y="275" width="522" height="24" rx="4"/>
+      <rect x="236" y="332" width="522" height="24" rx="4"/>
+      <rect x="236" y="389" width="522" height="24" rx="4"/>
+    </g>
+    <g fill="#45515a">
+      <rect x="236" y="275" width="522" height="24" rx="4"/>
+      <rect x="236" y="332" width="417.6" height="24" rx="4" fill="#e04d00"/>
+      <rect x="236" y="389" width="348" height="24" rx="4"/>
+    </g>
+    <g font-size="22">
+      <text x="44" y="295">20 Вт·ч/км</text>
+      <text x="44" y="352" fill="#aa3900" font-weight="700">25 Вт·ч/км</text>
+      <text x="44" y="409">30 Вт·ч/км</text>
+      <g text-anchor="end" font-weight="700">
+        <text x="876" y="295">72 км</text>
+        <text x="876" y="352" fill="#aa3900">57,6 км</text>
+        <text x="876" y="409">48 км</text>
+      </g>
+    </g>
+    <path d="M44 445h832" stroke="#ced3d7"/>
+    <g font-size="19" fill="#495158">
+      <text x="44" y="481">Пример расчёта при постоянном расходе</text>
+      <text x="876" y="481" text-anchor="end">welotok.ru/kalkulyator/</text>
+    </g>
+  </g>
+</svg>

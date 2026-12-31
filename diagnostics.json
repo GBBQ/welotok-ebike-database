@@ -1,0 +1,758 @@
+[
+  {
+    "system_id": "cmace-m5-m8",
+    "code": "E02",
+    "scope_ru": "CMACEWHEEL GW20, Y20, KS26 · M5, M8",
+    "meaning_ru": "Сигнал торможения. Уточните, возвращается ли рычаг.",
+    "manual_url": "https://media.cmacewheel.com/cmacewheel-m5-m8-hk811-manual-for-gw20-y20-ks26/",
+    "welotok_url": "https://welotok.ru/remont/provalivaetsya-ruchka-tormoza/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "cmace-m5-m8",
+    "code": "E06",
+    "scope_ru": "CMACEWHEEL GW20, Y20, KS26 · M5, M8",
+    "meaning_ru": "Напряжение аккумулятора ниже порога.",
+    "manual_url": "https://media.cmacewheel.com/cmacewheel-m5-m8-hk811-manual-for-gw20-y20-ks26/",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "cmace-m5-m8",
+    "code": "E07",
+    "scope_ru": "CMACEWHEEL GW20, Y20, KS26 · M5, M8",
+    "meaning_ru": "Сбой двигателя. Среди возможных причин указан сигнал датчиков Холла.",
+    "manual_url": "https://media.cmacewheel.com/cmacewheel-m5-m8-hk811-manual-for-gw20-y20-ks26/",
+    "welotok_url": "https://welotok.ru/remont/oshibka-e07/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "cmace-m5-m8",
+    "code": "E08",
+    "scope_ru": "CMACEWHEEL GW20, Y20, KS26 · M5, M8",
+    "meaning_ru": "Неисправность узла на руле. Производитель предлагает проверить его проводку.",
+    "manual_url": "https://media.cmacewheel.com/cmacewheel-m5-m8-hk811-manual-for-gw20-y20-ks26/",
+    "welotok_url": "https://welotok.ru/remont/ne-rabotaet-ruchka-gaza/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "cmace-m5-m8",
+    "code": "E09",
+    "scope_ru": "CMACEWHEEL GW20, Y20, KS26 · M5, M8",
+    "meaning_ru": "Сбой блока управления.",
+    "manual_url": "https://media.cmacewheel.com/cmacewheel-m5-m8-hk811-manual-for-gw20-y20-ks26/",
+    "welotok_url": "https://welotok.ru/zapchasti/kontroller/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "cmace-m5-m8",
+    "code": "E10",
+    "scope_ru": "CMACEWHEEL GW20, Y20, KS26 · M5, M8",
+    "meaning_ru": "Дисплей не получает данные от системы.",
+    "manual_url": "https://media.cmacewheel.com/cmacewheel-m5-m8-hk811-manual-for-gw20-y20-ks26/",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "cmace-m5-m8",
+    "code": "E16",
+    "scope_ru": "CMACEWHEEL GW20, Y20, KS26 · M5, M8",
+    "meaning_ru": "Короткое замыкание в цепи электрозамка. Не включайте систему до осмотра.",
+    "manual_url": "https://media.cmacewheel.com/cmacewheel-m5-m8-hk811-manual-for-gw20-y20-ks26/",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "04",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Ручка газа не вернулась в исходное положение, если установлена.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-rabotaet-ruchka-gaza/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "05",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Сбой ручки газа, если установлена.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-rabotaet-ruchka-gaza/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "07",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Сработала защита от повышенного напряжения.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/oshibka-e07/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "08",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Нарушен сигнал датчика Холла двигателя.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/motor-dergaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "09",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Сбой по фазам двигателя.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/motor-dergaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "10",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Двигатель достиг температурного предела защиты.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/otklyuchaetsya-na-podeme/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "11",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Сбой датчика температуры двигателя.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/motor-dergaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "12",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Ошибка измерения тока в контроллере.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/zapchasti/kontroller/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "13",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Сбой термодатчика аккумулятора.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "14",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Контроллер достиг температурного предела защиты.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/otklyuchaetsya-na-podeme/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "15",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Сбой датчика температуры контроллера.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/zapchasti/kontroller/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "21",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Ошибка датчика скорости.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-pokazyvaet-skorost/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "25",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Ошибка сигнала крутящего момента.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-rabotaet-pas/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "26",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Сбой канала скорости датчика крутящего момента.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-rabotaet-pas/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "27",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Превышение тока контроллера.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/zapchasti/kontroller/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "30",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Нарушение обмена данными.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "33",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Ошибочный сигнал тормоза, если установлены датчики.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/provalivaetsya-ruchka-tormoza/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "35",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Сбой в цепи контроля 15 В.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/zapchasti/kontroller/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "36",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Ошибка цепи опроса кнопок.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "37",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Сбой цепи сторожевого таймера WDT.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/zapchasti/kontroller/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "41",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Суммарное напряжение батареи слишком высокое.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "42",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Суммарное напряжение батареи слишком низкое.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "43",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Система сообщает о чрезмерной суммарной мощности ячеек.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "44",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Напряжение отдельной ячейки слишком высокое.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "45",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Температура батареи выше допустимой.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "46",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Температура батареи ниже допустимой.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "47",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Система сообщает о чрезмерном уровне заряда.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "48",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Система сообщает о слишком низком уровне заряда.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "61",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Сбой определения переключения, если функция предусмотрена.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/proskakivaet-cep/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "62",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Электронный переключатель не освобождается, если он установлен.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/proskakivaet-cep/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "71",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Заедание электронного замка, если установлен.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "bafang-c18-can",
+    "code": "81",
+    "scope_ru": "Bafang DP C18.CAN BUS",
+    "meaning_ru": "Ошибка модуля Bluetooth, если установлен.",
+    "manual_url": "https://www.bafang-e.com/Uploaded/Labels/BF-UM-C-DP%20C18-EN.pdf#page=14",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "turris",
+    "code": "21",
+    "scope_ru": "Ride1UP Turris",
+    "meaning_ru": "Батарея не обеспечивает нужное питание двигателя и дисплея. Укажите, был ли затяжной подъём.",
+    "manual_url": "https://support.ride1up.com/support/solutions/articles/65000191032-turris-display-error-codes",
+    "welotok_url": "https://welotok.ru/remont/otklyuchaetsya-na-podeme/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "turris",
+    "code": "22",
+    "scope_ru": "Ride1UP Turris",
+    "meaning_ru": "Ошибка ручки газа.",
+    "manual_url": "https://support.ride1up.com/support/solutions/articles/65000191032-turris-display-error-codes",
+    "welotok_url": "https://welotok.ru/remont/ne-rabotaet-ruchka-gaza/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "turris",
+    "code": "23",
+    "scope_ru": "Ride1UP Turris",
+    "meaning_ru": "Ошибка фаз двигателя. Сообщите, снимали ли заднее колесо.",
+    "manual_url": "https://support.ride1up.com/support/solutions/articles/65000191032-turris-display-error-codes",
+    "welotok_url": "https://welotok.ru/remont/motor-dergaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "turris",
+    "code": "24",
+    "scope_ru": "Ride1UP Turris",
+    "meaning_ru": "Нет обмена с двигателем или нарушен сигнал датчика Холла.",
+    "manual_url": "https://support.ride1up.com/support/solutions/articles/65000191032-turris-display-error-codes",
+    "welotok_url": "https://welotok.ru/remont/motor-dergaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "turris",
+    "code": "25",
+    "scope_ru": "Ride1UP Turris",
+    "meaning_ru": "Ошибка сигнала отключения тяги тормозом.",
+    "manual_url": "https://support.ride1up.com/support/solutions/articles/65000191032-turris-display-error-codes",
+    "welotok_url": "https://welotok.ru/remont/provalivaetsya-ruchka-tormoza/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "turris",
+    "code": "26",
+    "scope_ru": "Ride1UP Turris",
+    "meaning_ru": "Пониженное напряжение питания контроллера от батареи.",
+    "manual_url": "https://support.ride1up.com/support/solutions/articles/65000191032-turris-display-error-codes",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "turris",
+    "code": "30",
+    "scope_ru": "Ride1UP Turris",
+    "meaning_ru": "Нарушена связь контроллера с дисплеем.",
+    "manual_url": "https://support.ride1up.com/support/solutions/articles/65000191032-turris-display-error-codes",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "410",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Кнопка на велокомпьютере заблокирована.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "414",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Нарушено подключение выносного пульта.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "418",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Заблокирована кнопка выносного пульта.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "419",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка конфигурации.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "422",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Нарушено подключение блока привода.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/motor-dergaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "423",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка подключения тяговой батареи.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "424",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Компоненты системы не обмениваются данными штатно.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "426",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Превышено время ожидания внутри системы.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "430",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Разряжен собственный аккумулятор велокомпьютера.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "431",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка версии программного обеспечения.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "440",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Внутренний сбой привода.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/motor-dergaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "450",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Внутренний программный сбой.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "460",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка порта USB.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "490",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Внутренний сбой велокомпьютера.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "500",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Внутренний сбой привода.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/motor-dergaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "502",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка велосипедного освещения.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "503",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Неисправность датчика скорости.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-pokazyvaet-skorost/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "504",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Обнаружено искажение сигнала скорости. Помощь ограничена.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-pokazyvaet-skorost/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "510",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Сбой внутреннего датчика.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/motor-dergaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "511",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Внутренний сбой привода.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/motor-dergaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "530",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка аккумулятора.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "531",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка конфигурации.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "540",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Температура за пределами рабочего диапазона привода.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/otklyuchaetsya-na-podeme/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "550",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Обнаружена недопустимая нагрузка на систему.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "580",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка версии программного обеспечения.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "591",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка аутентификации.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "592",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Выявлен несовместимый компонент. Проверьте модель дисплея по документам.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "593",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка конфигурации.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "595",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка связи с приводом.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "596",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка связи с приводом.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/zapchasti/displey/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "602",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Внутренний сбой батареи.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "603",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Внутренний сбой батареи.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "605",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Температура батареи за пределами допустимого диапазона.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "606",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Внешняя ошибка батареи.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "610",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка напряжения батареи.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "620",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Ошибка зарядного устройства.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/zaryadka-gorit-zelenym/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "intuvia-255",
+    "code": "640",
+    "scope_ru": "Bosch Intuvia BUI255",
+    "meaning_ru": "Внутренний сбой батареи.",
+    "manual_url": "https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Bedienungsanleitungen/MY2021/Intuvia/Bosch-eBike-Manual-Intuvia-BUI255-MY21-WEU.pdf#page=17",
+    "welotok_url": "https://welotok.ru/remont/ne-vklyuchaetsya/",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "system_id": "lectric-e008",
+    "code": "E008",
+    "scope_ru": "Lectric eBikes · E008",
+    "meaning_ru": "Сообщение относится к ручке газа и её подключению.",
+    "manual_url": "https://help.lectricebikes.com/l/en/article/wrrkrc0cp8-error-code-e-008",
+    "welotok_url": "https://welotok.ru/remont/ne-rabotaet-ruchka-gaza/",
+    "checked_on": "2026-12-31"
+  }
+]
