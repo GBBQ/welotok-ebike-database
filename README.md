@@ -20,6 +20,8 @@
 | --- | --- | --- |
 | Сравнить цену, батарею, колёса, тормоза и массу | [Карточки всех версий](catalog.md) | [CSV](bikes.csv) · [JSON](bikes.json) |
 | Проверить, когда и у кого видели цену | [Как читать историю](data-guide.md#цены) | [Наблюдения](prices.csv) |
+| Решить, стоит ли доплачивать за 45 А·ч | [Три пары велосипедов, методика и источники](range-cost.md) · [Свой маршрут](https://welotok.ru/dannye/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=readme_range#trip) | [12 расчётов по ценам 30.12.2026](range-cost-2026-12-30.csv) |
+| Проверить размер камеры, длину цепи и другие параметры перед покупкой | [Подбор расходников на Велотоке](https://welotok.ru/zapchasti/rashodniki/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=readme_parts) | [Памятка по 31 позиции](parts-checklist.csv) |
 | Оценить пробег, затраты на зарядку и содержание | [Четыре расчёта с примерами](calculations.md) | [Python](range_calc.py) · [JavaScript](range_calc.js) |
 | Разобраться в коде ошибки по модели дисплея | [Справочник кодов](diagnostics.md) | [CSV](diagnostics.csv) · [JSON](diagnostics.json) |
 | Найти колодки по маркировке суппорта | [Таблица Shimano и подбор других деталей](fitment.md) | [CSV](fitment.csv) · [JSON](fitment.json) |
