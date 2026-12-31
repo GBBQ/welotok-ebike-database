@@ -1,0 +1,48 @@
+name: Welotok sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 13 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync.yml'
+      - 'sync.py'
+      - 'verify.py'
+      - 'diagnostics.csv'
+      - 'fitment.csv'
+permissions:
+  contents: write
+concurrency:
+  group: welotok-public-data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'GBBQ/welotok-ebike-database' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Test calculators
+        run: |
+          python3 -B range_calc.py --test
+          node range_calc.js --test
+      - name: Read public Welotok data
+        run: python3 -B sync.py
+      - name: Check tables, references and SQLite
+        run: |
+          python3 -B verify.py
+          sha256sum --check SHA256SUMS
+          cat summary.json
+      - name: Publish only changed data
+        run: |
+          git add -- README.md SHA256SUMS bikes.csv bikes.json catalog.md prices.csv pages.csv pages.json directory.md snapshot.js summary.json diagnostics.json fitment.json
+          if git diff --cached --quiet; then
+            echo 'Snapshot already current.'
+            exit 0
+          fi
+          git diff --cached --stat
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync Welotok catalog, prices and guide index'
+          git push origin HEAD:main
