@@ -2,7 +2,7 @@
 
 [Велоток](https://welotok.ru/) · [Таблица CSV](bikes.csv) · [Машинные данные](bikes.json) · [Как читать поля](data-guide.md)
 
-Дата каталога 2026-12-30. Все цены в рублях на указанную дату. Пробег заявлен поставщиком. Энергия рассчитана по номиналам. Прочерк означает отсутствие данных.
+Дата каталога 2026-12-31. Все цены в рублях на указанную дату. Пробег заявлен поставщиком. Энергия рассчитана по номиналам. Прочерк означает отсутствие данных.
 
 [ACID](#acid) | [Eltreco](#eltreco) | [GREEN CITY](#green-city) | [Kugoo](#kugoo) | [Minako](#minako) | [SK8](#sk8) | [Wenbox](#wenbox)
 
@@ -211,6 +211,21 @@
 | Штатная зарядка | 3 А |
 | Цена и условия | [63 400 ₽](https://minako.ru/product/minako-apex-black-488) на 2026-12-30 |
 
+### Minako Apex Pro
+
+[Обзор на Велотоке](https://welotok.ru/modeli/minako-apex-pro/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=catalog#apexpro) · [Источник характеристик](https://minako.ru/product/apex-pro-black-1273) · ID `apexpro`
+
+| Параметр | Данные |
+| --- | --- |
+| Батарея | 60 В × 30 А·ч = **1 800 Вт·ч** · съёмность не указана |
+| Пробег по источнику | до 100 км |
+| Масса велосипеда | 65 кг |
+| Допустимая нагрузка | 180 кг |
+| Колёса | 70/100-19, Chao Yang |
+| Тормоза | Гидравлика |
+| Штатная зарядка | 5 А |
+| Цена и условия | [107 000 ₽](https://minako.ru/product/apex-pro-black-1273) на 2026-12-31 · Предзаказ. Чёрный Apex_Pro_Black, цельная стальная рама, двигатель 3 000 Вт по карточке Minako. |
+
 ### Minako Delta · Li-ion
 
 [Обзор на Велотоке](https://welotok.ru/modeli/minako-delta/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=catalog#delta) · [Источник характеристик](https://minako.ru/product/tritsikl-minako-delta-red-li-ion-red-11074) · ID `delta`
@@ -256,6 +271,21 @@
 | Штатная зарядка | 3 А |
 | Цена и условия | [52 900 ₽](https://minako.ru/product/minako-f10-lite-blue-486) на 2026-12-30 |
 
+### Minako F10 Pro
+
+[Обзор на Велотоке](https://welotok.ru/modeli/minako-f10-pro/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=catalog#f10pro) · [Источник характеристик](https://minako.ru/product/minako-f10-pro-20ah-black-495) · ID `f10pro`
+
+| Параметр | Данные |
+| --- | --- |
+| Батарея | 48 В × 20 А·ч = **960 Вт·ч** · съёмная |
+| Пробег по источнику | до 80 км |
+| Масса велосипеда | 35 кг |
+| Допустимая нагрузка | 150 кг |
+| Колёса | 20×4, спицевые |
+| Тормоза | Гидравлика |
+| Штатная зарядка | 3 А |
+| Цена и условия | [57 800 ₽](https://minako.ru/product/minako-f10-pro-20ah-black-495) на 2026-12-31 · Чёрный F10_Black20Ah. В альтернативной карточке Маркета указаны 40 кг и нагрузка 130 кг против 35 и 150 кг у Minako. |
+
 ### Minako F11 Dual
 
 [Обзор на Велотоке](https://welotok.ru/modeli/minako-f11-dual/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=catalog#f11dual) · [Источник характеристик](https://minako.ru/product/minako-f11-dual-chernyi-20ah-82) · ID `f11dual`
@@ -270,6 +300,21 @@
 | Тормоза | Гидравлика |
 | Штатная зарядка | 3 А |
 | Цена и условия | [68 000 ₽](https://minako.ru/product/minako-f11-dual-chernyi-20ah-82) на 2026-12-30 |
+
+### Minako F11 Lite
+
+[Обзор на Велотоке](https://welotok.ru/modeli/minako-f11-lite/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=catalog#f11lite) · [Источник характеристик](https://minako.ru/product/minako-f11-lite-blue-484) · ID `f11lite`
+
+| Параметр | Данные |
+| --- | --- |
+| Батарея | 48 В × 20 А·ч = **960 Вт·ч** · съёмная |
+| Пробег по источнику | до 80 км |
+| Масса велосипеда | 36 кг |
+| Допустимая нагрузка | 150 кг |
+| Колёса | 20×4, спицевые |
+| Тормоза | Дисковые механические |
+| Штатная зарядка | 3 А |
+| Цена и условия | [52 900 ₽](https://minako.ru/product/minako-f11-lite-blue-484) на 2026-12-31 · Синий F11_Lite_Blue. Складная стальная рама, 36 кг с аккумулятором и 30 кг без него. |
 
 ### Minako F11 Pro
 
@@ -436,6 +481,21 @@
 | Штатная зарядка | 5 А |
 | Цена и условия | [84 890 ₽](https://minako.ru/product/elektrovelosiped-minako-u2-pro-45ah-purpurnyi-blue-11066) на 2026-12-30 · В наличии |
 
+### Minako UNO 16R · 21 А·ч
+
+[Обзор на Велотоке](https://welotok.ru/modeli/minako-uno-16r/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=catalog#uno16v21) · [Источник характеристик](https://minako.ru/product/elektrovelosiped-minako-uno-16r-21ah-lifepo4-sinii-blue-11079) · ID `uno16v21`
+
+| Параметр | Данные |
+| --- | --- |
+| Батарея | 60 В × 21 А·ч = **1 260 Вт·ч** · съёмная |
+| Пробег по источнику | до 70 км |
+| Масса велосипеда | Нет данных |
+| Допустимая нагрузка | 180 кг |
+| Колёса | 16×3.0 |
+| Тормоза | Гидравлика |
+| Штатная зарядка | Нет данных |
+| Цена и условия | [62 000 ₽](https://minako.ru/product/elektrovelosiped-minako-uno-16r-21ah-lifepo4-sinii-blue-11079) на 2026-12-31 · Синий Uno21ahBlue_16R. Напряжение по Rocket24. В таблице Minako указаны Li-ion и до 70 км, в галерее до 80 км. В адресе страницы есть LiFePO4. Сверьте маркировку. |
+
 ### Minako UNO 16R · 30 А·ч
 
 [Обзор на Велотоке](https://welotok.ru/modeli/minako-uno-16r/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=catalog#uno16) · [Источник характеристик](https://minako.ru/product/elektrovelosiped-minako-uno-16r-30ah-lifepo4-chernyi-black-11062) · ID `uno16`
@@ -465,6 +525,21 @@
 | Тормоза | Гидравлика |
 | Штатная зарядка | 3 А |
 | Цена и условия | [59 990 ₽](https://minako.ru/product/minako-uno-21ah-red-10232) на 2026-12-30 |
+
+### Minako UNO 20R · 30 А·ч
+
+[Обзор на Велотоке](https://welotok.ru/modeli/minako-uno-20r/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=catalog#uno20v30) · [Источник характеристик](https://minako.ru/product/minako-uno-30ah-lifepo4-black-10676) · ID `uno20v30`
+
+| Параметр | Данные |
+| --- | --- |
+| Батарея | 60 В × 30 А·ч = **1 800 Вт·ч** · съёмная |
+| Пробег по источнику | до 100 км |
+| Масса велосипеда | 61 кг |
+| Допустимая нагрузка | — |
+| Колёса | 20″ |
+| Тормоза | Гидравлика |
+| Штатная зарядка | Нет данных |
+| Цена и условия | [68 000 ₽](https://minako.ru/product/minako-uno-30ah-lifepo4-black-10676) на 2026-12-31 · Предзаказ. Чёрный uno_black30, LiFePO4. Масса по иллюстрации Minako, пробег на холостом ходу. В галерее указаны разные нагрузки, 130 и 220 кг. |
 
 ### Minako V.8 Pro
 
