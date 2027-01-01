@@ -6,13 +6,13 @@
 
 ## Основные разделы
 
-- [Электровелосипеды и запчасти](https://welotok.ru/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-31
+- [Электровелосипеды и запчасти](https://welotok.ru/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2027-01-01
 - [Аккумуляторы для электровелосипедов](https://welotok.ru/akkumulyatory/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-30
 - [Калькулятор запаса хода](https://welotok.ru/kalkulyator/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-31
 - [Модели электровелосипедов](https://welotok.ru/modeli/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-31
 - [Новости электровелосипедов](https://welotok.ru/novosti/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-30
 - [Как мы проверяем данные](https://welotok.ru/o-proekte/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-30
-- [Справочник владельца](https://welotok.ru/spravochnik/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-31
+- [Справочник владельца](https://welotok.ru/spravochnik/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2027-01-01
 - [Сравнение электровелосипедов](https://welotok.ru/sravnenie/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-31
 - [Запчасти для электровелосипедов](https://welotok.ru/zapchasti/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-31
 - [Рейтинги электровелосипедов](https://welotok.ru/reytingi/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-30
@@ -117,6 +117,8 @@
 - [Как хранить электровелосипед зимой в квартире или на балконе](https://welotok.ru/spravochnik/hranenie-elektrovelosipeda-zimoy/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-31
 - [Как выбрать электровелосипед для города](https://welotok.ru/spravochnik/kak-vybrat-elektrovelosiped/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-30
 - [Как выбрать велофару для города и тёмных дорожек](https://welotok.ru/spravochnik/kak-vybrat-velofaru/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-31
+- [Замёрз велозамок. Что делать, если ключ не поворачивается](https://welotok.ru/spravochnik/zamerz-velozamok/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2027-01-01
+- [Как обкатать шипованные шины на электровелосипеде](https://welotok.ru/spravochnik/obkatka-shipovannyh-shin/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2027-01-01
 - [Как выбрать замок для велосипеда и проверить размер U-lock](https://welotok.ru/spravochnik/kak-vybrat-velozamok/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-30
 - [Как выбрать крылья для велосипеда по ширине покрышки](https://welotok.ru/spravochnik/krylya-dlya-velosipeda/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-30
 - [Мёрзнут руки на велосипеде. Как подобрать муфты на руль](https://welotok.ru/spravochnik/mufty-na-rul-elektrovelosipeda/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-31
