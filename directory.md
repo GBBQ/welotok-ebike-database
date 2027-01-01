@@ -101,12 +101,20 @@
 
 ## Расчёты
 
-- [Сколько стоит дополнительный километр запаса хода](https://welotok.ru/dannye/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-31
+- [Сколько стоит дополнительный километр запаса хода](https://welotok.ru/dannye/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2027-01-01
 - [Сколько стоит содержать электровелосипед в месяц и за год](https://welotok.ru/raschety/stoimost-vladeniya/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-30
 - [За сколько смен окупится электровелосипед у курьера](https://welotok.ru/raschety/okupaemost-kurera/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-30
 - [Сколько стоит зарядить электровелосипед от розетки](https://welotok.ru/raschety/stoimost-zaryadki/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-30
 - [Какой запас хода останется у электровелосипеда зимой](https://welotok.ru/raschety/probeg-zimoy/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-30
 - [Сколько может стоить электровелосипед с пробегом](https://welotok.ru/raschety/cena-bu/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2026-12-30
+
+## Исследования Велотока
+
+- [Какие электровелосипеды весят до 30 кг и имеют съёмную батарею](https://welotok.ru/dannye/massa-i-semnaya-batareya/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2027-01-01
+- [Почему при 1 800 Вт·ч обещают и 60, и 100 км](https://welotok.ru/dannye/probeg-1800-vt-ch/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2027-01-01
+- [Сколько времени займёт зарядка от штатного блока](https://welotok.ru/dannye/vremya-shtatnoy-zaryadki/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2027-01-01
+- [Какие коды ошибок совпадают у разных электровелосипедов](https://welotok.ru/dannye/sovpadeniya-kodov-oshibok/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2027-01-01
+- [Сколько вариантов колодок есть у 91 суппорта Shimano](https://welotok.ru/dannye/kolodki-shimano/?utm_source=github&utm_medium=referral&utm_campaign=ebike_database&utm_content=directory) · 2027-01-01
 
 ## Справочник
 
