@@ -1,0 +1,489 @@
+{
+  "variants": 46,
+  "massKnown": 39,
+  "mass": [
+    {
+      "limit": 25,
+      "weightOnly": 2,
+      "count": 2,
+      "ids": [
+        "flex",
+        "flex3"
+      ]
+    },
+    {
+      "limit": 30,
+      "weightOnly": 8,
+      "count": 7,
+      "ids": [
+        "flex",
+        "flex3",
+        "v3",
+        "m1pro",
+        "e8b",
+        "v329",
+        "e8a"
+      ]
+    },
+    {
+      "limit": 35,
+      "weightOnly": 12,
+      "count": 11,
+      "ids": [
+        "flex",
+        "flex3",
+        "v3",
+        "m1pro",
+        "e8b",
+        "v329",
+        "e8a",
+        "f7",
+        "v8pro",
+        "f10pro",
+        "f11pro"
+      ]
+    },
+    {
+      "limit": 40,
+      "weightOnly": 15,
+      "count": 13,
+      "ids": [
+        "flex",
+        "flex3",
+        "v3",
+        "m1pro",
+        "e8b",
+        "v329",
+        "e8a",
+        "f7",
+        "v8pro",
+        "f10pro",
+        "f11pro",
+        "f10lite",
+        "f11lite"
+      ]
+    }
+  ],
+  "range": [
+    {
+      "text": "до 100 км",
+      "n": 5,
+      "ids": [
+        "apexpro",
+        "titan",
+        "min30",
+        "uno16",
+        "uno20v30"
+      ]
+    },
+    {
+      "text": "70 или 100 км",
+      "n": 1,
+      "ids": [
+        "mp30"
+      ]
+    },
+    {
+      "text": "до 60 км",
+      "n": 4,
+      "ids": [
+        "wen30",
+        "w3",
+        "w5",
+        "w7"
+      ]
+    }
+  ],
+  "route": [
+    {
+      "whPerKm": 18,
+      "kmWith20PercentReserve": 80
+    },
+    {
+      "whPerKm": 25,
+      "kmWith20PercentReserve": 57.6
+    },
+    {
+      "whPerKm": 30,
+      "kmWith20PercentReserve": 48
+    }
+  ],
+  "charge": [
+    {
+      "id": "v8pro",
+      "amps": 3,
+      "ah": 13,
+      "hours": 4.333333333333333
+    },
+    {
+      "id": "v1s",
+      "amps": 2,
+      "ah": 10.4,
+      "hours": 5.2
+    },
+    {
+      "id": "apexpro",
+      "amps": 5,
+      "ah": 30,
+      "hours": 6
+    },
+    {
+      "id": "mp30",
+      "amps": 5,
+      "ah": 30,
+      "hours": 6
+    },
+    {
+      "id": "titan",
+      "amps": 5,
+      "ah": 30,
+      "hours": 6
+    },
+    {
+      "id": "min30",
+      "amps": 5,
+      "ah": 30,
+      "hours": 6
+    },
+    {
+      "id": "wen30",
+      "amps": 5,
+      "ah": 30,
+      "hours": 6
+    },
+    {
+      "id": "w3",
+      "amps": 5,
+      "ah": 30,
+      "hours": 6
+    },
+    {
+      "id": "w5",
+      "amps": 5,
+      "ah": 30,
+      "hours": 6
+    },
+    {
+      "id": "w7",
+      "amps": 5,
+      "ah": 30,
+      "hours": 6
+    },
+    {
+      "id": "v3",
+      "amps": 2,
+      "ah": 13,
+      "hours": 6.5
+    },
+    {
+      "id": "v329",
+      "amps": 2,
+      "ah": 13,
+      "hours": 6.5
+    },
+    {
+      "id": "v4x",
+      "amps": 2,
+      "ah": 13,
+      "hours": 6.5
+    },
+    {
+      "id": "apex",
+      "amps": 3,
+      "ah": 20,
+      "hours": 6.666666666666667
+    },
+    {
+      "id": "delta",
+      "amps": 3,
+      "ah": 20,
+      "hours": 6.666666666666667
+    },
+    {
+      "id": "f10dual",
+      "amps": 3,
+      "ah": 20,
+      "hours": 6.666666666666667
+    },
+    {
+      "id": "f10lite",
+      "amps": 3,
+      "ah": 20,
+      "hours": 6.666666666666667
+    },
+    {
+      "id": "f10pro",
+      "amps": 3,
+      "ah": 20,
+      "hours": 6.666666666666667
+    },
+    {
+      "id": "f11dual",
+      "amps": 3,
+      "ah": 20,
+      "hours": 6.666666666666667
+    },
+    {
+      "id": "f11lite",
+      "amps": 3,
+      "ah": 20,
+      "hours": 6.666666666666667
+    },
+    {
+      "id": "f11pro",
+      "amps": 3,
+      "ah": 20,
+      "hours": 6.666666666666667
+    },
+    {
+      "id": "v5",
+      "amps": 3,
+      "ah": 20.8,
+      "hours": 6.933333333333334
+    },
+    {
+      "id": "mp21",
+      "amps": 3,
+      "ah": 21,
+      "hours": 7
+    },
+    {
+      "id": "m21",
+      "amps": 3,
+      "ah": 21,
+      "hours": 7
+    },
+    {
+      "id": "uno20",
+      "amps": 3,
+      "ah": 21,
+      "hours": 7
+    },
+    {
+      "id": "plus",
+      "amps": 3.5,
+      "ah": 28.6,
+      "hours": 8.171428571428573
+    },
+    {
+      "id": "min45",
+      "amps": 5,
+      "ah": 45,
+      "hours": 9
+    },
+    {
+      "id": "wen45",
+      "amps": 5,
+      "ah": 45,
+      "hours": 9
+    },
+    {
+      "id": "w2",
+      "amps": 5,
+      "ah": 45,
+      "hours": 9
+    },
+    {
+      "id": "w3p",
+      "amps": 5,
+      "ah": 45,
+      "hours": 9
+    },
+    {
+      "id": "w5b",
+      "amps": 5,
+      "ah": 45,
+      "hours": 9
+    }
+  ],
+  "medianMinutes": 400,
+  "timeBands": {
+    "<6": 2,
+    "=6": 8,
+    "(6,8]": 15,
+    ">8": 6
+  },
+  "codes": 84,
+  "exact": {
+    "keys": 4,
+    "affected": 8,
+    "matches": [
+      [
+        "21",
+        [
+          [
+            "bafang-c18-can",
+            "21"
+          ],
+          [
+            "turris",
+            "21"
+          ]
+        ]
+      ],
+      [
+        "25",
+        [
+          [
+            "bafang-c18-can",
+            "25"
+          ],
+          [
+            "turris",
+            "25"
+          ]
+        ]
+      ],
+      [
+        "26",
+        [
+          [
+            "bafang-c18-can",
+            "26"
+          ],
+          [
+            "turris",
+            "26"
+          ]
+        ]
+      ],
+      [
+        "30",
+        [
+          [
+            "bafang-c18-can",
+            "30"
+          ],
+          [
+            "turris",
+            "30"
+          ]
+        ]
+      ]
+    ]
+  },
+  "simplified": {
+    "keys": 8,
+    "affected": 17,
+    "matches": [
+      [
+        "7",
+        [
+          [
+            "cmace-m5-m8",
+            "E07"
+          ],
+          [
+            "bafang-c18-can",
+            "07"
+          ]
+        ]
+      ],
+      [
+        "8",
+        [
+          [
+            "cmace-m5-m8",
+            "E08"
+          ],
+          [
+            "bafang-c18-can",
+            "08"
+          ],
+          [
+            "lectric-e008",
+            "E008"
+          ]
+        ]
+      ],
+      [
+        "9",
+        [
+          [
+            "cmace-m5-m8",
+            "E09"
+          ],
+          [
+            "bafang-c18-can",
+            "09"
+          ]
+        ]
+      ],
+      [
+        "10",
+        [
+          [
+            "cmace-m5-m8",
+            "E10"
+          ],
+          [
+            "bafang-c18-can",
+            "10"
+          ]
+        ]
+      ],
+      [
+        "21",
+        [
+          [
+            "bafang-c18-can",
+            "21"
+          ],
+          [
+            "turris",
+            "21"
+          ]
+        ]
+      ],
+      [
+        "25",
+        [
+          [
+            "bafang-c18-can",
+            "25"
+          ],
+          [
+            "turris",
+            "25"
+          ]
+        ]
+      ],
+      [
+        "26",
+        [
+          [
+            "bafang-c18-can",
+            "26"
+          ],
+          [
+            "turris",
+            "26"
+          ]
+        ]
+      ],
+      [
+        "30",
+        [
+          [
+            "bafang-c18-can",
+            "30"
+          ],
+          [
+            "turris",
+            "30"
+          ]
+        ]
+      ]
+    ]
+  },
+  "pairs": 240,
+  "calipers": 91,
+  "partNumbers": 15,
+  "pads": {
+    "1": 31,
+    "2": 15,
+    "3": 1,
+    "4": 44
+  },
+  "both": 60
+}
