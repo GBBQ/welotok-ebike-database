@@ -1,6 +1,6 @@
 {
   "catalog_date": "2026-12-31",
-  "latest_page_change": "2027-01-01",
+  "latest_page_change": "2027-01-02",
   "variants": 46,
   "review_pages": 35,
   "branded_groups": {
@@ -12,7 +12,7 @@
     "SK8": 1,
     "Wenbox": 8
   },
-  "pages": 132,
+  "pages": 134,
   "price_observations": 45,
   "missing": {
     "price_rub": 1,
